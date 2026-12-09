@@ -1,0 +1,181 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --electric-blue: #0f85d9;
+    --sky-cyan: #74bff4;
+    --pure-black: #090d16;
+    --pure-white: #ffffff;
+    --off-white: #f8fafc;
+    --slate-muted: #475569;
+  }
+
+  html {
+    background-color: #ffffff;
+    color: #090d16;
+    font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+  }
+
+  body {
+    background-color: #ffffff;
+    color: #090d16;
+    overflow-x: hidden;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  .font-display {
+    font-family: 'Space Grotesk', system-ui, sans-serif;
+  }
+}
+
+/* Custom clean scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f5f9;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #0f85d9, #090d16);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #0f85d9;
+}
+
+/* Professional Light & Dark Architectural Glass Cards */
+.glass-card-light {
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid rgba(9, 13, 22, 0.09);
+  box-shadow: 0 18px 45px rgba(9, 13, 22, 0.05), 0 2px 8px rgba(9, 13, 22, 0.03);
+}
+
+.glass-card-light-hover {
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 0.35s ease,
+    box-shadow 0.35s ease;
+}
+
+.glass-card-light-hover:hover {
+  border-color: rgba(15, 133, 217, 0.55);
+  box-shadow: 0 24px 60px rgba(15, 133, 217, 0.14),
+    0 8px 24px rgba(9, 13, 22, 0.06);
+}
+
+.glass-card-dark {
+  background: linear-gradient(
+    145deg,
+    rgba(17, 24, 39, 0.9) 0%,
+    rgba(9, 13, 22, 0.96) 100%
+  );
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid rgba(116, 191, 244, 0.22);
+  box-shadow: 0 24px 55px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.06);
+}
+
+.glass-card-dark-hover {
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 0.35s ease,
+    box-shadow 0.35s ease;
+}
+
+.glass-card-dark-hover:hover {
+  border-color: rgba(116, 191, 244, 0.55);
+  box-shadow: 0 24px 60px rgba(15, 133, 217, 0.28),
+    inset 0 1px 0 rgba(116, 191, 244, 0.2);
+}
+
+/* Crisp Architectural Grids */
+.grid-backdrop-light {
+  background-image: linear-gradient(to right, rgba(9, 13, 22, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(9, 13, 22, 0.045) 1px, transparent 1px);
+  background-size: 56px 56px;
+}
+
+.grid-backdrop-dark {
+  background-image: linear-gradient(to right, rgba(116, 191, 244, 0.07) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(116, 191, 244, 0.07) 1px, transparent 1px);
+  background-size: 56px 56px;
+}
+
+/* Primary Buttons */
+.btn-electric {
+  background: linear-gradient(135deg, #0f85d9 0%, #0b6cb3 100%);
+  color: #ffffff;
+  box-shadow: 0 10px 28px rgba(15, 133, 217, 0.32), inset 0 1px 0 rgba(255, 255, 255, 0.22);
+  transition: all 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.btn-electric:hover {
+  background: linear-gradient(135deg, #1694ee 0%, #0f85d9 100%);
+  box-shadow: 0 14px 36px rgba(15, 133, 217, 0.45);
+  transform: translateY(-2px);
+}
+
+.btn-black {
+  background: #090d16;
+  color: #ffffff;
+  box-shadow: 0 10px 26px rgba(9, 13, 22, 0.18);
+  transition: all 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.btn-black:hover {
+  background: #0f85d9;
+  box-shadow: 0 14px 32px rgba(15, 133, 217, 0.35);
+  transform: translateY(-2px);
+}
+
+.btn-outline-black {
+  background: rgba(255, 255, 255, 0.85);
+  color: #090d16;
+  border: 1.5px solid rgba(9, 13, 22, 0.18);
+  backdrop-filter: blur(10px);
+  transition: all 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.btn-outline-black:hover {
+  border-color: #0f85d9;
+  color: #0f85d9;
+  background: rgba(15, 133, 217, 0.05);
+  transform: translateY(-2px);
+}
+
+.btn-glass-dark {
+  background: rgba(255, 255, 255, 0.06);
+  color: #ffffff;
+  border: 1px solid rgba(116, 191, 244, 0.35);
+  backdrop-filter: blur(12px);
+  transition: all 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.btn-glass-dark:hover {
+  background: rgba(15, 133, 217, 0.2);
+  border-color: #74bff4;
+  transform: translateY(-2px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
